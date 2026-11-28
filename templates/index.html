@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AI Personal Assistant</title>
-    <link rel="stylesheet" href="static/style.css" />
+    <link rel="stylesheet" href="/static/style.css" />
   </head>
   <body>
-    <h1 class="main-heading">AI Peronal Assistant</h1>
+    <h1 class="main-heading">AI Personal Assistant</h1>
 
     <div class="container">
       <h2>Ask Anything</h2>
@@ -20,22 +20,22 @@
         />
         <button type="submit">Ask</button>
       </form>
-      <p id="ask-loading" style="display: none">Proceesing</p>
+      <p id="ask-loading" style="display: none">Processing...</p>
       <p id="answer"></p>
       <hr />
       <h2>Summarize Email</h2>
       <form id="emailForm">
-        <input
-          type="text"
+        <textarea
           name="email"
+          rows="6"
           placeholder="Paste your email here..."
           required
-        />
+        ></textarea>
         <button type="submit">Summarize</button>
       </form>
-      <p id="summary-loading" style="display: none">Proceesing</p>
+      <p id="summary-loading" style="display: none">Processing...</p>
       <p id="summary"></p>
     </div>
-    <script src="static/script.js"></script>
+    <script src="/static/script.js"></script>
   </body>
 </html>

@@ -25,7 +25,7 @@ def ask():
             {"role": "system", "content": "Act like a helpful personal assistant"},
             {"role": "user", "content": question},
         ],
-        temprature=0.7,
+        temperature=0.7,
         max_output_tokens=512,
     )
     answer = response.output_text.strip()
@@ -43,7 +43,7 @@ def summarize():
             {"role": "system", "content": "Act like an expert email assistant"},
             {"role": "user", "content": prompt},
         ],
-        temprature=0.2,
+        temperature=0.2,
         max_output_tokens=512,
     )
     answer = response.output_text.strip()
